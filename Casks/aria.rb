@@ -1,6 +1,6 @@
 cask "aria" do
-  version "0.13.0"
-  sha256 "acb0165960486361ea6b4f86cda24a76a41d80f935648a1a3f4dfcdd56f13cef"
+  version "0.14.0"
+  sha256 "9dcd045463b919fcae5d0250e418cf90422c1798bbf85c332cb260a6854d6985"
 
   url "https://github.com/Farhad-Shabani/aria/releases/download/v#{version}/Aria.dmg"
   name "Aria"
