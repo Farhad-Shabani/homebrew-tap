@@ -22,9 +22,11 @@ cask "aria" do
   uninstall launchctl: "io.github.farhad-shabani.aria.daemon",
             quit:      "io.github.farhad-shabani.aria.mac"
 
-  zap trash: [
-    "~/.aria",
-    "~/Library/Logs/aria-daemon.log",
-    "~/Library/Preferences/io.github.farhad-shabani.aria.mac.plist",
-  ]
+  zap quit:  "io.github.farhad-shabani.aria.inputmethod.Dictation",
+      trash: [
+        "~/.aria",
+        "~/Library/Input Methods/AriaInputMethod.app",
+        "~/Library/Logs/aria-daemon.log",
+        "~/Library/Preferences/io.github.farhad-shabani.aria.mac.plist",
+      ]
 end
